@@ -1,0 +1,63 @@
+/* Content: Chandra Prakash S / Actinic Light Photography.
+   Titles, clients, places and descriptions come from his Behance profile
+   (behance.net/actiniclight). `year` is the year each project was published there.
+   `img` lists files in assets/work/<id>/ as [file, width, height]; the first is the cover. */
+window.PROJECTS = [
+  { id: 'vairamuthu', featured: true, title: 'Vairamuthu', cat: 'Portrait', client: 'Kavi Perarasu Vairamuthu', place: '', year: '2026',
+    note: 'Studio portraits of the poet and lyricist honoured with the title Kavi Perarasu, Emperor of Poets. Controlled light and close framing, from gravity to warmth.',
+    img: [['01', 1800, 1800], ['02', 1800, 1800], ['03', 1800, 1800]] },
+  { id: 'campa', featured: true, title: 'Campa Energy', cat: 'Campaign', client: 'Campa · Reliance', place: 'Sepang, Malaysia', year: '2026',
+    note: 'Ajith Kumar for Campa Energy, shot on the race track at Sepang, Malaysia. A production built on speed and scale, directed by Shiva with cinematographers Diwakaran Raghunathan and Vetri Palanisamy.',
+    img: [['01', 1200, 1645], ['02', 1200, 1673], ['03', 1200, 1661]] },
+  { id: 'mari', featured: true, title: 'Mari Selvaraj', cat: 'Portrait', client: 'Provoke Lifestyle', place: '', year: '2026',
+    note: 'The director of Pariyerum Perumal, photographed in studio for a Provoke Lifestyle cover and portrait series. Colour and black and white.',
+    img: [['07', 1800, 1200], ['01', 1080, 1350], ['05', 1200, 1800], ['02', 1800, 1200], ['04', 1800, 1200], ['06', 1800, 1200]] },
+  { id: 'mahaveer', featured: true, title: 'Mahaveers', cat: 'Fashion', client: 'Mahaveers, The Silk People', place: '', year: '2025',
+    note: 'Silk saree campaign for Mahaveers, The Silk People. Rich interiors and garden daylight.',
+    img: [['01', 854, 1280], ['04', 1280, 854], ['06', 854, 1280], ['02', 1280, 854], ['05', 1280, 1210], ['03', 854, 1280], ['07', 854, 1280]] },
+  { id: 'pijja', featured: true, title: 'Pijja', cat: 'Food', client: 'Pijja by Kari Theory · Radisson Blu', place: '', year: '2025',
+    note: 'Food photography for Pijja by Kari Theory at Radisson Blu. Fire, spice and the cheese pull, each pizza given its own set.',
+    img: [['04', 1436, 958], ['03', 790, 988], ['02', 1468, 980], ['01', 1466, 979], ['05', 1223, 975]] },
+  { id: 'splash', featured: true, title: 'Splash', cat: 'Studio study', client: 'Personal work', place: 'Studio', year: '2026',
+    note: 'Water frozen mid-flight. A black and white studio series on texture, contrast and the exact moment force becomes shape.',
+    img: [['02', 1200, 1672], ['01', 1200, 1800], ['03', 1200, 1800]] },
+  { id: 'fishermen', featured: true, title: 'Morning Ascent', cat: 'Documentary', client: 'Personal work', place: '', year: '2026',
+    note: 'Fishermen launching their boats at sunrise: muscle, rope and wind in the first light, before the city wakes.',
+    img: [['02', 1800, 1200], ['01', 1800, 1200]] },
+  { id: 'grt', featured: true, title: 'Grand Madurai', cat: 'Hospitality', client: 'GRT Hotels & Resorts', place: 'Madurai', year: '2025',
+    note: 'Lobby, lounges and public spaces of the Grand Madurai by GRT Hotels.',
+    img: [['01', 1800, 1201], ['04', 1800, 1201], ['02', 1800, 1201], ['03', 1800, 1201], ['05', 1800, 1201]] },
+  { id: 'vkf', featured: true, title: 'VK Fasteners', cat: 'Product', client: 'VK Fasteners', place: 'Studio', year: '2025',
+    note: 'Seals, rings and gaskets on seamless sweeps. Industrial components treated with the precision of a catalogue still life.',
+    img: [['02', 1800, 1201], ['03', 1800, 1201], ['06', 1800, 1201], ['01', 1800, 1201], ['05', 1800, 1201], ['07', 1800, 1201], ['04', 1800, 1201]] },
+  { id: 'insaplex', featured: true, title: 'Insaplex', cat: 'Industrial', client: 'Insaplex', place: '', year: '2025',
+    note: 'Machines, test labs and the people who run them, photographed on the factory floor for Insaplex.',
+    img: [['07', 1800, 1201], ['08', 1800, 1201], ['03', 1800, 1201], ['04', 1800, 1201], ['09', 1800, 1201], ['06', 1800, 1201], ['01', 1800, 1201], ['05', 1800, 1201], ['02', 1800, 1201]] },
+
+  { id: 'wiv', title: 'WIV', cat: 'Fashion', client: 'WIV', place: '', year: '2026',
+    note: 'Menswear campaign for WIV, from “Create the Code” to “It’s On”.',
+    img: [['01', 1273, 1800], ['03', 1273, 1800], ['02', 1273, 1800]] },
+  { id: 'radisson', title: 'Desserts', cat: 'Food', client: 'Radisson Blu', place: '', year: '2025',
+    note: 'Plated desserts for Radisson Blu.',
+    img: [['02', 1348, 979], ['01', 1466, 978], ['03', 1011, 948]] },
+  { id: 'fleur', title: 'White Pepper', cat: 'Product', client: 'Fleur Colonie', place: 'Studio', year: '2023',
+    note: 'The white pepper range for Fleur Colonie, on a single grey sweep.',
+    img: [['02', 1200, 1800], ['01', 1200, 1800], ['05', 1200, 1800], ['03', 1200, 1800]] },
+  { id: 'pamban', title: 'Pamban Bridge', cat: 'Aerial', client: 'Personal work', place: 'Rameswaram', year: '2024',
+    note: 'The road and rail bridges between Rameswaram island and the mainland, seen from the air.',
+    img: [['01', 1800, 1350], ['02', 1800, 1350], ['03', 1800, 1350]] },
+  { id: 'dhanushkodi', title: 'Dhanushkodi', cat: 'Landscape', client: 'Personal work', place: 'Rameswaram', year: '2024',
+    note: 'The tip of Rameswaram island, where the Bay of Bengal meets the Gulf of Mannar.',
+    img: [['01', 1800, 1350], ['02', 1800, 1012], ['03', 1800, 1012], ['04', 1800, 1012]] },
+];
+
+/* From the client list on his Behance profile (typos corrected). */
+window.CLIENTS = [
+  'Panasonic', 'Toyota Connect', 'Apollo Hospitals', 'Radisson Blu', 'GRT Hotels & Resorts', 'Club Mahindra',
+  'CavinKare', 'Aachi Masala', 'Everest', 'Mangaldeep', 'Poorvika', 'Naturals', 'Florsheim', 'Butterfly',
+  'MGM Healthcare', 'Chettinad Health City', 'Global Hospital', 'Sansone', 'Cigno Nero', 'Vaya', 'Cavins',
+  'Salsalito', 'Vijay Shanthi', 'RMKV', 'Pothys', 'Mahaveers', 'The Chennai Silks', 'PSR Silk Sarees', 'VNH',
+  'FASO', 'Aravinth', 'Yasko', 'Ramraj', 'Alaya Cotton', 'Ramachandran Silks', 'Parthas', 'WIV', 'SKC Silks',
+  'Sree Kumaran Thangamaligai', 'Pathanjili Silks', "Pachaiyappa's Silks", 'Sri Kumaran Stores', 'Mr. Gold',
+  'Coir-On', 'Red Box', 'The Chinese Story', 'Nyle Naturals', 'Fleur Colonie', 'GRT Cloud Kitchen',
+];
